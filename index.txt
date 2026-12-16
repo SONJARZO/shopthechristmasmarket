@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Market Shopping Guide | AI For Kingdom Builders and Faithkonnect</title>
+<meta name="claude:search" content="A one-page holiday shopping guide listing the presenters from a virtual Christmas market for faith-driven creators and business owners. Visitors browse cards with each seller's offer, price or code, and shop buttons, and can filter by category. Christmas red, green and gold design with a free gift box and a join invite at the end. Also called a vendor directory or holiday gift guide.">
+<meta name="description" content="Shop the faith-driven creators and businesses from the December 15, 2026 virtual Christmas Market.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#011635;--navy-mid:#02204e;--navy-dark:#010e22;--red:#B3202E;--red-dark:#8E1824;--gold:#B99446;--ice:#EEF3FA;--ink:#14213D;--muted:#55607A;--white:#fff}
+  *{box-sizing:border-box;min-width:0}
+  body{margin:0;font-family:'DM Sans',Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;overflow-x:clip}
+  h1,h2,h3{font-family:'Playfair Display',Georgia,serif;margin:0;line-height:1.1}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+  .btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.2)}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-white{background:#fff;color:var(--navy)}
+  header.hero{background:linear-gradient(160deg,var(--navy-dark),var(--navy) 55%,var(--navy-mid));color:#fff;text-align:center;padding:60px 20px 64px;border-bottom:6px solid var(--red)}
+  .wreath{display:block;margin:0 auto 10px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+  .brand{font-family:'Playfair Display',serif;font-size:clamp(22px,3.4vw,30px);font-weight:700;color:#fff;letter-spacing:.5px}
+  .date{margin-top:6px;font-size:15px;color:#c9d6ea}
+  header.hero h1{font-size:clamp(34px,6vw,56px);margin:14px 0 12px}
+  header.hero p{max-width:680px;margin:0 auto;font-size:18px;color:#e6edf7}
+  .hosts{margin-top:14px;font-size:15px;color:#c9d6ea}
+  .hero .btn{margin-top:26px}
+  .join{background:var(--red);color:#fff;text-align:center;padding:52px 20px}
+  .join.big{padding:72px 20px;background:linear-gradient(160deg,var(--red-dark),var(--red))}
+  .join h2{font-size:clamp(30px,5vw,48px);color:#fff}
+  .join p{max-width:700px;margin:14px auto 0;font-size:18px}
+  .join .btn{margin-top:26px;font-size:20px;padding:16px 34px}
+  .join.big .btn{font-size:22px;padding:18px 38px}
+  .cohost{margin-top:24px;font-size:clamp(18px,2.4vw,22px);font-weight:700}
+  .cohost a{color:#fff;text-decoration:underline;text-underline-offset:4px}
+  section{padding:48px 0}
+  .section-title{text-align:center;margin-bottom:28px}
+  .section-title h2{font-size:clamp(28px,4vw,38px);color:var(--navy)}
+  .section-title p{color:var(--muted);margin:8px 0 0}
+  .rule{width:80px;height:4px;background:var(--red);margin:12px auto 0;border-radius:2px}
+  .thanks{background:var(--ice);border-radius:16px;padding:28px;text-align:center;max-width:820px;margin:0 auto}
+  .thanks h2{color:var(--red);font-size:28px}
+  .thanks p{margin:10px 0 0;font-size:17px}
+  .art{margin:0;background:var(--navy)}
+  .art img{display:block;width:100%;max-height:560px;object-fit:cover}
+  .filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px}
+  .filters button{font:inherit;font-weight:700;font-size:15px;padding:10px 18px;min-height:44px;border-radius:999px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+  .filters button.active,.filters button:hover{background:var(--navy);color:#fff}
+  .filters button:focus-visible,.btn:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:20px}
+  .card{background:#fff;border-radius:16px;padding:22px;border:1px solid #dde4ef;border-top:6px solid var(--navy);box-shadow:0 4px 16px rgba(1,22,53,.07);display:flex;flex-direction:column}
+  .card:nth-child(even){border-top-color:var(--red)}
+  .card .who{font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);font-weight:700}
+  .card h3{font-size:22px;color:var(--navy);margin:4px 0 2px}
+  .card .biz{color:var(--red);font-weight:700;margin-bottom:10px}
+  .card .offer{margin:0 0 12px}
+  .deal{display:inline-block;background:var(--ice);border:1px dashed var(--navy);border-radius:10px;padding:8px 12px;font-weight:700;margin-bottom:14px}
+  .deal .code{color:var(--red);letter-spacing:1px}
+  .card .actions{margin-top:auto;display:flex;flex-direction:column;gap:10px}
+  .card .actions .btn{text-align:center}
+  .links{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:14px}
+  .links a{text-decoration:none;font-weight:700;color:var(--navy)}
+  .links a:hover{text-decoration:underline}
+  .tag{font-size:12px;font-weight:700;color:var(--navy);background:var(--ice);border-radius:999px;padding:3px 10px;align-self:flex-start;margin-bottom:10px}
+  .hidden{display:none !important}
+  .note{max-width:820px;margin:0 auto;background:var(--ice);border-left:5px solid var(--red);border-radius:10px;padding:18px 22px;color:var(--muted);font-size:15px}
+  .gift{background:linear-gradient(160deg,var(--navy-dark),var(--navy));color:#fff;padding:56px 20px}
+  .gift .box{max-width:860px;margin:0 auto;display:flex;gap:24px;align-items:center;flex-wrap:wrap;border:2px solid #fff;border-radius:18px;padding:30px}
+  .gift .text{flex:1;min-width:240px}
+  .gift .label{font-weight:700;color:#ffb3ba;font-size:15px}
+  .gift h3{font-size:clamp(24px,3.5vw,30px);margin:6px 0 8px}
+  .gift p{margin:0;color:#e6edf7}
+  footer{background:var(--navy-dark);color:#c9d6ea;text-align:center;font-size:14px;padding:24px 20px}
+  footer a{color:#fff}
+  @media(prefers-reduced-motion:reduce){.btn{transition:none}}
+  @media print{
+    header.hero,.join,.gift{background:#fff !important;color:var(--ink) !important}
+    header.hero h1,.brand,.join h2,.gift h3{color:var(--navy) !important}
+    .filters{display:none}.art img{max-height:300px}
+    .card{break-inside:avoid;box-shadow:none}
+    .btn{border:1px solid var(--navy);color:var(--navy) !important;background:#fff !important}
+    .card a[href]::after{content:" (" attr(href) ")";font-size:11px;color:#555;word-break:break-all}
+    .hidden{display:flex !important}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="wreath" viewBox="0 0 140 150" width="120" height="129" aria-hidden="true"><circle cx="70" cy="70" r="49" fill="none" stroke="#174f2c" stroke-width="16"/><ellipse cx="122.0" cy="70.0" rx="13" ry="7" fill="#2E8B4A" transform="rotate(90 122.0 70.0)"/><ellipse cx="114.8" cy="80.2" rx="13" ry="7" fill="#1F6B3A" transform="rotate(103 114.8 80.2)"/><ellipse cx="116.9" cy="92.6" rx="13" ry="7" fill="#1F6B3A" transform="rotate(116 116.9 92.6)"/><ellipse cx="106.0" cy="98.7" rx="13" ry="7" fill="#2E8B4A" transform="rotate(129 106.0 98.7)"/><ellipse cx="102.4" cy="110.7" rx="13" ry="7" fill="#1F6B3A" transform="rotate(141 102.4 110.7)"/><ellipse cx="90.0" cy="111.4" rx="13" ry="7" fill="#1F6B3A" transform="rotate(154 90.0 111.4)"/><ellipse cx="81.6" cy="120.7" rx="13" ry="7" fill="#2E8B4A" transform="rotate(167 81.6 120.7)"/><ellipse cx="70.0" cy="116.0" rx="13" ry="7" fill="#1F6B3A" transform="rotate(180 70.0 116.0)"/><ellipse cx="58.4" cy="120.7" rx="13" ry="7" fill="#1F6B3A" transform="rotate(193 58.4 120.7)"/><ellipse cx="50.0" cy="111.4" rx="13" ry="7" fill="#2E8B4A" transform="rotate(206 50.0 111.4)"/><ellipse cx="37.6" cy="110.7" rx="13" ry="7" fill="#1F6B3A" transform="rotate(219 37.6 110.7)"/><ellipse cx="34.0" cy="98.7" rx="13" ry="7" fill="#1F6B3A" transform="rotate(231 34.0 98.7)"/><ellipse cx="23.1" cy="92.6" rx="13" ry="7" fill="#2E8B4A" transform="rotate(244 23.1 92.6)"/><ellipse cx="25.2" cy="80.2" rx="13" ry="7" fill="#1F6B3A" transform="rotate(257 25.2 80.2)"/><ellipse cx="18.0" cy="70.0" rx="13" ry="7" fill="#1F6B3A" transform="rotate(270 18.0 70.0)"/><ellipse cx="25.2" cy="59.8" rx="13" ry="7" fill="#2E8B4A" transform="rotate(283 25.2 59.8)"/><ellipse cx="23.1" cy="47.4" rx="13" ry="7" fill="#1F6B3A" transform="rotate(296 23.1 47.4)"/><ellipse cx="34.0" cy="41.3" rx="13" ry="7" fill="#1F6B3A" transform="rotate(309 34.0 41.3)"/><ellipse cx="37.6" cy="29.3" rx="13" ry="7" fill="#2E8B4A" transform="rotate(321 37.6 29.3)"/><ellipse cx="50.0" cy="28.6" rx="13" ry="7" fill="#1F6B3A" transform="rotate(334 50.0 28.6)"/><ellipse cx="58.4" cy="19.3" rx="13" ry="7" fill="#1F6B3A" transform="rotate(347 58.4 19.3)"/><ellipse cx="70.0" cy="24.0" rx="13" ry="7" fill="#2E8B4A" transform="rotate(360 70.0 24.0)"/><ellipse cx="81.6" cy="19.3" rx="13" ry="7" fill="#1F6B3A" transform="rotate(373 81.6 19.3)"/><ellipse cx="90.0" cy="28.6" rx="13" ry="7" fill="#1F6B3A" transform="rotate(386 90.0 28.6)"/><ellipse cx="102.4" cy="29.3" rx="13" ry="7" fill="#2E8B4A" transform="rotate(399 102.4 29.3)"/><ellipse cx="106.0" cy="41.3" rx="13" ry="7" fill="#1F6B3A" transform="rotate(411 106.0 41.3)"/><ellipse cx="116.9" cy="47.4" rx="13" ry="7" fill="#1F6B3A" transform="rotate(424 116.9 47.4)"/><ellipse cx="114.8" cy="59.8" rx="13" ry="7" fill="#2E8B4A" transform="rotate(437 114.8 59.8)"/><circle cx="115.1" cy="86.4" r="4.5" fill="#D7263D"/><circle cx="120.1" cy="89.4" r="3.5" fill="#B3202E"/><circle cx="90.3" cy="113.5" r="4.5" fill="#D7263D"/><circle cx="95.3" cy="116.5" r="3.5" fill="#B3202E"/><circle cx="53.6" cy="115.1" r="4.5" fill="#D7263D"/><circle cx="58.6" cy="118.1" r="3.5" fill="#B3202E"/><circle cx="24.9" cy="86.4" r="4.5" fill="#D7263D"/><circle cx="29.9" cy="89.4" r="3.5" fill="#B3202E"/><circle cx="24.9" cy="53.6" r="4.5" fill="#D7263D"/><circle cx="29.9" cy="56.6" r="3.5" fill="#B3202E"/><circle cx="49.7" cy="26.5" r="4.5" fill="#D7263D"/><circle cx="54.7" cy="29.5" r="3.5" fill="#B3202E"/><circle cx="86.4" cy="24.9" r="4.5" fill="#D7263D"/><circle cx="91.4" cy="27.9" r="3.5" fill="#B3202E"/><circle cx="111.6" cy="46.0" r="4.5" fill="#D7263D"/><circle cx="116.6" cy="49.0" r="3.5" fill="#B3202E"/><g transform="translate(70 118)">
+<path d="M0 0 C-22 -18 -36 -6 -30 6 C-24 16 -8 8 0 0Z" fill="#B3202E"/>
+<path d="M0 0 C22 -18 36 -6 30 6 C24 16 8 8 0 0Z" fill="#B3202E"/>
+<path d="M-3 2 L-14 26 L-6 22 L-2 30 L2 4Z" fill="#8E1824"/>
+<path d="M3 2 L14 26 L6 22 L2 30 L-2 4Z" fill="#8E1824"/>
+<circle r="6" fill="#D7263D"/></g></svg>
+  <div class="brand">AI For Kingdom Builders™</div>
+  <h1>Christmas Market Shopping Guide</h1>
+  <p>Gifts, books, coaching and tools from faith-driven creators and business owners. Shop directly with each seller.</p>
+  <div class="hosts">Virtual Christmas Market, December 15, 2026 · Hosted by AI For Kingdom Builders (Sonja and Dr. Jarvis Sulcer) and Faith United Network (Jean O'Connor and Gerard DiPietro)</div>
+  <a class="btn btn-red" href="#shop">Start shopping</a>
+</header>
+
+<section class="join" id="join-top">
+  <h2>Please join us!</h2>
+  <p>AI For Kingdom Builders is a free community helping faith-driven entrepreneurs use AI to grow their businesses and advance the gospel.</p>
+  <a class="btn btn-white" href="https://www.skool.com/ai-for-kingdom-builders-2617" target="_blank" rel="noopener">Join AI For Kingdom Builders, free</a>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="thanks">
+      <h2>Thank you for teaching and sharing</h2>
+      <p>To every presenter who showed up, shared their story and taught us something: thank you. This guide keeps your offers in one place so our community can support you long after tonight.</p>
+    </div>
+  </div>
+</section>
+
+<figure class="art">
+  <img src="christmas-market-art-2026-12-15.jpg" alt="A snowy stained-glass holiday market at dusk, with shoppers, gift stalls and a lit Christmas tree in front of a city skyline" width="1484" height="1060">
+</figure>
+
+<section id="shop">
+  <div class="wrap">
+    <div class="section-title">
+      <h2>Shop the Market</h2>
+      <p>Presenters are listed in speaking order.</p>
+      <div class="rule"></div>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter by category">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="books">Books &amp; Journals</button>
+      <button data-filter="coaching">Coaching &amp; Community</button>
+      <button data-filter="tools">Tools &amp; Apps</button>
+      <button data-filter="health">Health &amp; Wellness</button>
+      <button data-filter="ministry">Ministry</button>
+    </div>
+
+    <div class="grid" id="grid">
+
+      <article class="card" data-cat="ministry coaching">
+        <span class="tag">Ministry · Community</span>
+        <div class="who">Jean O'Connor &amp; Gerard DiPietro</div>
+        <h3>Faithkonnect</h3>
+        <div class="biz">Faith United Network</div>
+        <p class="offer">A faith-based social media home to connect, equip and empower believers through community, media and biblical teaching.</p>
+        <div class="deal">Join the community</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://www.faithkonnect.vip/feed" target="_blank" rel="noopener">Visit Faithkonnect</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="coaching">
+        <span class="tag">Coaching · Community</span>
+        <div class="who">Candice Edwards</div>
+        <h3>Honestly Candice Collective</h3>
+        <div class="biz">Beyond the Suck</div>
+        <p class="offer">A community for walking through hard seasons, with workshops and a "Living Room" for real connection.</p>
+        <div class="deal">$27 first month (then $47/month) · code <span class="code">CHRISTMAS20</span></div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://buy.stripe.com/bJefZg75E3TvcbqdIB9IQ0f" target="_blank" rel="noopener">Join the Collective</a>
+          <div class="links">
+            <a href="https://www.beyondthesuck.com" target="_blank" rel="noopener">Website</a>
+            <a href="https://www.instagram.com/honestlycandice/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="books">
+        <span class="tag">Books</span>
+        <div class="who">Jacquelyn Lynn</div>
+        <h3>Christian Business Almanac</h3>
+        <div class="biz">Christian Almanac</div>
+        <p class="offer">A page-a-day guide for business people, with scripture and encouragement for every day of the year.</p>
+        <div class="deal">$24.99</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://ChristianAlmanac.com/cba" target="_blank" rel="noopener">Get the Almanac</a>
+          <div class="links">
+            <a href="https://www.amazon.com/dp/1941826490" target="_blank" rel="noopener">On Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="books">
+        <span class="tag">Books · Kids</span>
+        <div class="who">Zofia Sulcer</div>
+        <h3>The Names of God Activity Book</h3>
+        <div class="biz">Digital activity book for kids</div>
+        <p class="offer">A digital activity book that helps children learn the names of God.</p>
+        <div class="deal">$10</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://namesofgodbook.zofiasulcer.com/book" target="_blank" rel="noopener">Get the Book</a>
+          <div class="links">
+            <a href="https://www.instagram.com/zoemley/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="coaching">
+        <span class="tag">Coaching · Authors</span>
+        <div class="who">Rodney Washington</div>
+        <h3>Clarity to Content to Cashflow Primer</h3>
+        <div class="biz">The Published Creator</div>
+        <p class="offer">A concierge 1-on-1 session to get clear on the one person, one problem and one solution you're uniquely positioned to solve, and how to reach the people looking for it.</p>
+        <div class="deal">$250</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://buy.stripe.com/eVq7sLcxxcZE18G9SAcZa0T" target="_blank" rel="noopener">Book Your Session</a>
+          <div class="links">
+            <a href="https://www.skool.com/thepublishedcreator-2767/about" target="_blank" rel="noopener">Community</a>
+            <a href="https://www.instagram.com/thepublishedcreator/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.tiktok.com/@rodneywashingtoncreative" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://www.linkedin.com/in/rodneylwashington" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.youtube.com/@thepublishedcreator" target="_blank" rel="noopener">YouTube</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="coaching">
+        <span class="tag">Coaching · Small Business</span>
+        <div class="who">Shira Lotzar</div>
+        <h3>Small Business Coaching</h3>
+        <div class="biz">Purposeful Hire</div>
+        <p class="offer">Structured coaching to grow your business, built on her Six Pillars of Business Development.</p>
+        <div class="deal">Free 30-minute consultation</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://calendly.com/shira-4/networking-discussion" target="_blank" rel="noopener">Book a Free Call</a>
+          <div class="links">
+            <a href="https://www.purposefulhire.com" target="_blank" rel="noopener">Website</a>
+            <a href="https://www.linkedin.com/in/shiralotzar" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.boomerworks.org" target="_blank" rel="noopener">BoomerWorks videos</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="health">
+        <span class="tag">Health · Wellness</span>
+        <div class="who">Kisha Salters</div>
+        <h3>7-Day Mind Body Reset</h3>
+        <div class="biz">Kee Elements for Healthy Living</div>
+        <p class="offer">An integrative health reset focused on everyday choices that help prevent chronic illness.</p>
+        <div class="deal">$15 with code <span class="code">Kingdom</span></div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://l.bttr.to/il7s6" target="_blank" rel="noopener">Start the Reset</a>
+          <div class="links">
+            <a href="https://www.keeelementsforhealthyliving.com" target="_blank" rel="noopener">Website</a>
+            <a href="https://www.instagram.com/keeelementsforhealthyliving/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <span class="tag">Tools · Authors</span>
+        <div class="who">Sonja Sulcer</div>
+        <h3>Social Media Engagement Dashboard</h3>
+        <div class="biz">SONJARZOAI</div>
+        <p class="offer">Stay up to date with your audience on Instagram and Facebook, and get the words you need to speak to them directly and make more sales.</p>
+        <div class="deal">$67 one-time with code <span class="code">CHRISTMAS30</span></div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://sonjarzoai.com/engagement-dashboard" target="_blank" rel="noopener">Get the Dashboard</a>
+          <div class="links">
+            <a href="https://sonjarzoai.com" target="_blank" rel="noopener">Website</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="books">
+        <span class="tag">Books · Authors</span>
+        <div class="who">Liza Marie Garcia</div>
+        <h3>The Faith Effect</h3>
+        <div class="biz">CEO Book Publishing</div>
+        <p class="offer"><em>The Faith Effect: 9 Women, 9 Stories, One God Who Changes Everything.</em> Authors: ask about a 3-page magazine feature, $177 this week only.</p>
+        <div class="deal">Book $19.99 · Feature $177</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://nowgc.com/product/the-faith-effect-9-women-9-stories-one-god-who-changes-everything-pre-sale/" target="_blank" rel="noopener">Get the Book</a>
+          <div class="links">
+            <a href="https://ceobookpublishing.com" target="_blank" rel="noopener">Website</a>
+            <a href="https://www.linkedin.com/in/lizamariegarcia/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="health">
+        <span class="tag">Wellness</span>
+        <div class="who">Kareem Allen</div>
+        <h3>The Air Blount Kit</h3>
+        <div class="biz">The Air Blount</div>
+        <p class="offer">No smoke, no vapor, just flavored air.</p>
+        <div class="deal">10% off with code <span class="code">LIVE10</span></div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://theairblount.com/collections/all" target="_blank" rel="noopener">Shop the Kits</a>
+          <div class="links">
+            <a href="https://theairblount.com" target="_blank" rel="noopener">Website</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="ministry">
+        <span class="tag">Ministry</span>
+        <div class="who">Heather Sullivan</div>
+        <h3>Partner in God's Global Mission</h3>
+        <div class="biz">Wycliffe Bible Translators USA</div>
+        <p class="offer">Help bring the Bible to every language through Heather's work as a Wycliffe missionary.</p>
+        <div class="deal">Monthly or one-time giving</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://wycliffe.org/partner/heather" target="_blank" rel="noopener">Partner with Heather</a>
+          <div class="links">
+            <a href="https://facebook.com/thetechmissionary" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.linkedin.com/in/thetechmissionary/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="books">
+        <span class="tag">Devotional · Journal</span>
+        <div class="who">Penney Douglas</div>
+        <h3>Quieted By His Love</h3>
+        <div class="biz">Safe Haven Homeschooling</div>
+        <p class="offer">A devotional journal to help you rest in God's love.</p>
+        <div class="deal">See page for details</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://mailchi.mp/safehavenhomeschool/quietedbyhislove" target="_blank" rel="noopener">Get the Devotional</a>
+          <div class="links">
+            <a href="https://safehavenhomeschool.com" target="_blank" rel="noopener">Website</a>
+            <a href="https://facebook.com/penneymarie" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="coaching books">
+        <span class="tag">Journaling · Coaching</span>
+        <div class="who">Paula Ann Kochanek</div>
+        <h3>January Journal</h3>
+        <div class="biz">SpeakYourRhyme</div>
+        <p class="offer">A 4-week session for the thing you want to finally do this year but have been putting off too long.</p>
+        <div class="deal">$59</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://mailchi.mp/9e98e590b842/what-do-you-want-to-finally-do-this-year-that-you-have-been-putting-off-too-long" target="_blank" rel="noopener">Join January Journal</a>
+          <div class="links">
+            <a href="https://www.facebook.com/paula.kochanek.58" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="books">
+        <span class="tag">Books · Bible</span>
+        <div class="who">Dr. Drake Travis</div>
+        <h3>Journey Through The Bible</h3>
+        <div class="biz">OnWORD Life</div>
+        <p class="offer">Adam to the Apocalypse: the Bible story taught clearly.</p>
+        <div class="deal">$9.95</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://onwordlife.com/" target="_blank" rel="noopener">Get the Book</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="books">
+        <span class="tag">Books</span>
+        <div class="who">Darlene Christy</div>
+        <h3>Agape Love: The Spirit of Champions</h3>
+        <div class="biz">Inspiring Lives Media</div>
+        <p class="offer">Signed copies of the book by Earl and Darlene Christy.</p>
+        <div class="deal">$29.95 · free shipping</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://itsagapelove.com" target="_blank" rel="noopener">Get a Signed Copy</a>
+          <div class="links">
+            <a href="https://darlenechristy.com" target="_blank" rel="noopener">Website</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <span class="tag">Tools · Apps</span>
+        <div class="who">JA Rood</div>
+        <h3>Room Vision App</h3>
+        <div class="biz">THEE ARTIST</div>
+        <p class="offer">See your room in a new way with the Room Vision app.</p>
+        <div class="deal">2 free trials</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://roomvisionapp.app/" target="_blank" rel="noopener">Try Room Vision</a>
+          <div class="links">
+            <a href="https://www.theeartist.company" target="_blank" rel="noopener">Website</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="books">
+        <span class="tag">Books · Kids · STEM</span>
+        <div class="who">Dr. Jarvis Sulcer</div>
+        <h3>We Are STEM Notebook</h3>
+        <div class="biz">We Are STEM</div>
+        <p class="offer">A notebook that celebrates young scientists, engineers and makers.</p>
+        <div class="deal">$11.99</div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://www.amazon.com/dp/B0B1JNF4W8" target="_blank" rel="noopener">Get the Notebook</a>
+          <div class="links">
+            <a href="https://drjarvissulcer.com" target="_blank" rel="noopener">Website</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="note">
+      <strong style="color:var(--navy)">How to shop:</strong> Tap any button to buy or book directly with that seller. AI For Kingdom Builders and Faithkonnect don't sell these items or handle payments, delivery, returns or refunds, so please contact each seller with questions.
+    </div>
+  </div>
+</section>
+
+<section class="gift" id="gift">
+  <div class="box">
+    <div class="text">
+      <div class="label">A free gift from Sonja</div>
+      <h3>Gratitude: A Christmas Devotional &amp; Coloring Book</h3>
+      <p>A 7-day devotional on Isaiah 9:6, plus 10 pages to color right in your browser.</p>
+    </div>
+    <a class="btn btn-red" href="https://sonjarzo.github.io/gratitudechristmasdevotional/" target="_blank" rel="noopener">Get your free gift</a>
+  </div>
+</section>
+
+<section class="join big" id="join">
+  <h2>Please join us!</h2>
+  <p>Join AI For Kingdom Builders, our free community, for the next market and our weekly sessions.</p>
+  <a class="btn btn-white" href="https://www.skool.com/ai-for-kingdom-builders-2617" target="_blank" rel="noopener">Join AI For Kingdom Builders, free</a>
+  <div class="cohost">Also connect with our co-host at <a href="https://www.faithkonnect.vip/feed" target="_blank" rel="noopener">Faithkonnect.vip</a></div>
+</section>
+
+<footer>
+  © 2026 SONJARZOAI · AI For Kingdom Builders™ · Christmas Market Shopping Guide
+</footer>
+
+<script>
+  (function(){
+    var buttons=document.querySelectorAll('.filters button');
+    var cards=document.querySelectorAll('#grid .card');
+    buttons.forEach(function(b){
+      b.addEventListener('click',function(){
+        buttons.forEach(function(x){x.classList.remove('active')});
+        b.classList.add('active');
+        var f=b.getAttribute('data-filter');
+        cards.forEach(function(c){
+          var cats=(c.getAttribute('data-cat')||'').split(' ');
+          c.classList.toggle('hidden', f!=='all' && cats.indexOf(f)===-1);
+        });
+      });
+    });
+  })();
+</script>
+</body>
+</html>
